@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.example.com/blog/your-post/"
+  },
+  "headline": "YOUR ARTICLE TITLE",
+  "description": "A short summary of the article, written for the reader.",
+  "image": [
+    "https://www.example.com/images/article-cover.jpg"
+  ],
+  "datePublished": "2026-01-01T09:00:00+00:00",
+  "dateModified": "2026-01-01T09:00:00+00:00",
+  "author": {
+    "@type": "Person",
+    "name": "AUTHOR NAME",
+    "url": "https://www.example.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "YOUR BUSINESS NAME",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.example.com/images/logo.png"
+    }
+  }
+}
