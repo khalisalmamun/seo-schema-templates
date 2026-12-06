@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "YOUR FIRST QUESTION?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your answer in plain text. Keep it short and make sure it matches what visitors can read on the page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "YOUR SECOND QUESTION?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your second answer. Add one Question block for every question shown on the page."
+      }
+    }
+  ]
+}
