@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://www.example.com/#business",
+  "name": "YOUR BUSINESS NAME",
+  "url": "https://www.example.com/",
+  "image": "https://www.example.com/images/storefront.jpg",
+  "logo": "https://www.example.com/images/logo.png",
+  "description": "One or two plain sentences about what the business does and who it serves.",
+  "telephone": "+1-000-000-0000",
+  "email": "hello@example.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "YOUR STREET ADDRESS",
+    "addressLocality": "YOUR CITY",
+    "addressRegion": "YOUR STATE OR REGION",
+    "postalCode": "YOUR POSTAL CODE",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": "YOUR CITY"
+  },
+  "sameAs": [
+    "https://www.facebook.com/YOUR-PAGE",
+    "https://www.linkedin.com/company/YOUR-COMPANY"
+  ]
+}
